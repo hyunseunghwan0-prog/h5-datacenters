@@ -43,7 +43,7 @@ export default function Sidebar({ current, navigate }) {
         {collapsed ? (
           /* Collapsed: just the building icon from color logo */
           <img
-            src="/h5-logo-white.png"
+            src="/h5_logo_white.png"
             alt="H5"
             style={{ width: 28, height: 28, objectFit: 'contain', objectPosition: 'left center', flexShrink: 0 }}
           />
@@ -51,7 +51,7 @@ export default function Sidebar({ current, navigate }) {
           /* Expanded: full color logo + sub-label */
           <div style={{ flex: 1, minWidth: 0 }}>
             <img
-              src="/h5-logo-white.png"
+              src="/h5_logo_white.png"
               alt="H5 Data Centers"
               style={{ height: 28, maxWidth: 160, objectFit: 'contain', objectPosition: 'left center', display: 'block' }}
             />
